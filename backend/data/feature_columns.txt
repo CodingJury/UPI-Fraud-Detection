@@ -1,0 +1,30 @@
+amount (INR)
+amount_log
+amount_zscore
+hour_of_day
+day_of_week
+is_weekend
+merchant_txn_count
+merchant_fraud_rate
+same_bank
+bank_pair_fraud_rate
+bank_pair_txn_count
+sender_age_risk
+receiver_age_risk
+age_diff
+network_quality
+device_risk
+txn_type_risk
+is_successful
+is_high_value
+is_night_time
+transaction type_encoded
+merchant_category_encoded
+transaction_status_encoded
+sender_age_group_encoded
+receiver_age_group_encoded
+sender_state_encoded
+sender_bank_encoded
+receiver_bank_encoded
+device_type_encoded
+network_type_encoded
